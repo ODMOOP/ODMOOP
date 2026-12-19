@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 390" role="img" aria-labelledby="title"><title id="title">ODMOOP · Mechatronics: computer vision, MuJoCo, CAD, embedded controls and fibre laser cutting</title>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#27343c" fill="none"/></pattern></defs>
+<rect x="1" y="1" width="1038" height="388" rx="20" fill="#12161b" stroke="#34424b" stroke-width="2"/>
+<path d="M48 61H992M48 269H992" stroke="#34424b"/>
+<g font-family="monospace" font-size="17" fill="#ffbc66"><text x="48" y="41">ODMOOP / ENGINEERING</text></g>
+<text x="45" y="144" font-family="system-ui,sans-serif" font-size="65" font-weight="750" fill="#f0f3f4">Mechatronics</text>
+<g font-family="system-ui,sans-serif" font-size="25" fill="#b6c0c7"><text x="48" y="191">Computer vision, control systems</text><text x="48" y="227">and machines that do real work.</text></g>
+<rect x="640" y="86" width="352" height="160" rx="10" fill="#172026" stroke="#33424b"/><rect x="650" y="96" width="332" height="140" fill="url(#grid)"/>
+<path d="M670 195L803 167L957 193L824 221ZM670 195V205L824 231L957 203V193M677 113H953" fill="none" stroke="#8a9ba9" stroke-width="2"/>
+<path d="M705 192L913 187" stroke="#a86c40" stroke-width="2" opacity=".7"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;190 -4;0 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" dur="3.8s" repeatCount="indefinite"/>
+<rect x="693" y="112" width="31" height="40" rx="4" fill="#273641" stroke="#b2c0cb" stroke-width="2"/><path d="M701 152H716L711 164H706Z" fill="#b2c0cb"/><path d="M708.5 164V192M698 187L692 183M719 186L725 181" stroke="#ffbc66" stroke-width="2"/><circle cx="708.5" cy="192" r="3" fill="#fff3d5"/></g>
+<g font-family="monospace" font-size="18" fill="#e7edf0"><text x="48" y="315"><tspan fill="#ffbc66">01</tspan> COMPUTER VISION</text><text x="383" y="315"><tspan fill="#ffbc66">02</tspan> MUJOCO SIMULATION</text><text x="719" y="315"><tspan fill="#ffbc66">03</tspan> CAD / 3D DESIGN</text><text x="48" y="351"><tspan fill="#ffbc66">04</tspan> EMBEDDED CONTROLS</text><text x="383" y="351"><tspan fill="#ffbc66">05</tspan> LiDAR / FLUTTER</text><text x="719" y="351"><tspan fill="#ffbc66">06</tspan> FIBRE LASER</text></g></svg>
